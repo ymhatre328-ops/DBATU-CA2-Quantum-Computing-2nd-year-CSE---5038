@@ -1,5 +1,11 @@
 # Quantum Computing – CA2 Assignment
 
+## Student Information
+- **Name:** Yash Sandesh Mhatre
+- **PRN:** 2503033111905038
+- **Branch:** Integrated Computer Science and Engineering
+- **Subject:** Quantum Computing CA2
+
 ## Introduction
 This repository contains the implementation of the CA2 assignment on **Introduction to Quantum Computing**, completed using Python and Qiskit.
 
@@ -45,7 +51,8 @@ This repository contains the implementation of the CA2 assignment on **Introduct
 These experiments demonstrate the fundamental concepts of quantum computing, including single-qubit operations, multi-qubit states, quantum measurements, entanglement and quantum correlations.
 
 ---
+
 **Course:** Introduction to Quantum Computing  
 **University:** Dr. Babasaheb Ambedkar Technological University, Lonere  
-**Branch:** Computer Science and Engineering  
+**Branch:** Integrated Computer Science and Engineering  
 **Academic Year:** 2026–27
